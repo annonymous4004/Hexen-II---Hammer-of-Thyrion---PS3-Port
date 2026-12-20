@@ -3,7 +3,7 @@ Hexen II (Hammer of Thyrion 1.5.9) for the Sony PlayStation 3
 
 Version 1.0 (the first release).
 
-- Hexen II and the Portal of Praevus mission pack, with the Demoness;
+- Hexen II and the Portal of Praevus mission pack,
   custom map packs from a CUSTOM folder, the Demoness there too.
 - OpenGL renderer on the RSX: the world and the models transformed by
   the RSX, the rest by up to 5 SPUs; 720p, original 4:3 or widescreen.
